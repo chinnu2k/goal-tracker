@@ -53,7 +53,7 @@ export default function App() {
       <div className="glass-card p-4">
 
         <div className="d-flex justify-content-between align-items-center mb-4">
-          <h2>Execution OS</h2>
+          <h2>GOALS TRACKER - GENIE</h2>
           <div className="score-ring" style={{"--score":score}}>
             {score}%
           </div>
